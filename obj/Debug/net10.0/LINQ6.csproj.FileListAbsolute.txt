@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\LINQ6\bin\Debug\net10.0\LINQ6.exe
+C:\Users\Admin\Desktop\LINQ6\bin\Debug\net10.0\LINQ6.deps.json
+C:\Users\Admin\Desktop\LINQ6\bin\Debug\net10.0\LINQ6.runtimeconfig.json
+C:\Users\Admin\Desktop\LINQ6\bin\Debug\net10.0\LINQ6.dll
+C:\Users\Admin\Desktop\LINQ6\bin\Debug\net10.0\LINQ6.pdb
+C:\Users\Admin\Desktop\LINQ6\obj\Debug\net10.0\LINQ6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\LINQ6\obj\Debug\net10.0\LINQ6.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\LINQ6\obj\Debug\net10.0\LINQ6.AssemblyInfo.cs
+C:\Users\Admin\Desktop\LINQ6\obj\Debug\net10.0\LINQ6.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\LINQ6\obj\Debug\net10.0\LINQ6.dll
+C:\Users\Admin\Desktop\LINQ6\obj\Debug\net10.0\refint\LINQ6.dll
+C:\Users\Admin\Desktop\LINQ6\obj\Debug\net10.0\LINQ6.pdb
+C:\Users\Admin\Desktop\LINQ6\obj\Debug\net10.0\LINQ6.genruntimeconfig.cache
+C:\Users\Admin\Desktop\LINQ6\obj\Debug\net10.0\ref\LINQ6.dll
